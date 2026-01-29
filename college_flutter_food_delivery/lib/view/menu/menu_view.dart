@@ -1,0 +1,46 @@
+import 'package:college_flutter_food_delivery/common/color_extension.dart';
+import 'package:flutter/material.dart';
+
+class MenuView extends StatefulWidget {
+  const MenuView({Key? key}) : super(key: key);
+
+  @override
+  State<MenuView> createState() => _MenuViewState();
+}
+
+class _MenuViewState extends State<MenuView> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body:
+      Padding(
+        padding: const EdgeInsets.all(50.0),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Text(
+              "Menu",
+              style: TextStyle(
+                  color: TColor.primaryText,
+                  fontSize: 20,
+                  fontWeight: FontWeight.w800),
+            ),
+            IconButton(
+              onPressed: () {
+                // Navigator.push(
+                //     context,
+                //     MaterialPageRoute(
+                //         builder: (context) => const MyOrderView()));
+              },
+              icon: Image.asset(
+                "assets/img/shopping_cart.png",
+                width: 25,
+                height: 25,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
